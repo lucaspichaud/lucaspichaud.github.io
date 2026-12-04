@@ -1015,3 +1015,76 @@ figcaption {
     from { opacity: 0; transform: translate(-50%, 10px); }
     to { opacity: 1; transform: translate(-50%, 0); }
 }
+
+
+
+
+@media (min-width: 901px) {
+    .dropdown-menu.dropdown-large {
+        min-width: 330px;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1000px) {
+    .main-nav > ul {
+        gap: 18px;
+    }
+
+    .main-nav > ul > li > a {
+        font-size: 0.95rem;
+    }
+}
+
+.ac-tag.tag-maintenir {
+    background: #d35400;
+}
+
+.ac-tag.tag-implanter {
+    background: #8e44ad;
+}
+
+.ac-code {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+}
+
+.competence-grid.grid-4 {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+}
+
+.conformite-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.conformite-list li {
+    margin-bottom: 8px;
+}
+
+.statut {
+    display: inline-block;
+    min-width: 80px;
+    margin-right: 6px;
+    padding: 1px 8px;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: white;
+}
+
+.statut-ok {
+    background: #27ae60;
+}
+
+.statut-reserve {
+    background: #d35400;
+}
